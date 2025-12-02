@@ -1,0 +1,90 @@
+{
+    "3D_Chibi": {
+        "path": "lora_adapters/3D_Chibi/3D_Chibi_adapter",
+        "adapter_name": "3D_Chibi_adapter"
+    },
+    "American_Cartoon": {
+        "path": "lora_adapters/American_Cartoon/American_Cartoon_adapter",
+        "adapter_name": "American_Cartoon_adapter"
+    },
+    "Chinese_Ink": {
+        "path": "lora_adapters/Chinese_Ink/Chinese_Ink_adapter",
+        "adapter_name": "Chinese_Ink_adapter"
+    },
+    "Clay_Toy": {
+        "path": "lora_adapters/Clay_Toy/Clay_Toy_adapter",
+        "adapter_name": "Clay_Toy_adapter"
+    },
+    "Fabric": {
+        "path": "lora_adapters/Fabric/Fabric_adapter",
+        "adapter_name": "Fabric_adapter"
+    },
+    "Ghibli": {
+        "path": "lora_adapters/Ghibli/Ghibli_adapter",
+        "adapter_name": "Ghibli_adapter"
+    },
+    "Irasutoya": {
+        "path": "lora_adapters/Irasutoya/Irasutoya_adapter",
+        "adapter_name": "Irasutoya_adapter"
+    },
+    "Jojo": {
+        "path": "lora_adapters/Jojo/Jojo_adapter",
+        "adapter_name": "Jojo_adapter"
+    },
+    "LEGO": {
+        "path": "lora_adapters/LEGO/LEGO_adapter",
+        "adapter_name": "LEGO_adapter"
+    },
+    "Line": {
+        "path": "lora_adapters/Line/Line_adapter",
+        "adapter_name": "Line_adapter"
+    },
+    "Macaron": {
+        "path": "lora_adapters/Macaron/Macaron_adapter",
+        "adapter_name": "Macaron_adapter"
+    },
+    "Oil_Painting": {
+        "path": "lora_adapters/Oil_Painting/Oil_Painting_adapter",
+        "adapter_name": "Oil_Painting_adapter"
+    },
+    "Origami": {
+        "path": "lora_adapters/Origami/Origami_adapter",
+        "adapter_name": "Origami_adapter"
+    },
+    "Paper_Cutting": {
+        "path": "lora_adapters/Paper_Cutting/Paper_Cutting_adapter",
+        "adapter_name": "Paper_Cutting_adapter"
+    },
+    "Picasso": {
+        "path": "lora_adapters/Picasso/Picasso_adapter",
+        "adapter_name": "Picasso_adapter"
+    },
+    "Pixel": {
+        "path": "lora_adapters/Pixel/Pixel_adapter",
+        "adapter_name": "Pixel_adapter"
+    },
+    "Pop_Art": {
+        "path": "lora_adapters/Pop_Art/Pop_Art_adapter",
+        "adapter_name": "Pop_Art_adapter"
+    },
+    "Poly": {
+        "path": "lora_adapters/Poly/Poly_adapter",
+        "adapter_name": "Poly_adapter"
+    },
+    "Rick_Morty": {
+        "path": "lora_adapters/Rick_Morty/Rick_Morty_adapter",
+        "adapter_name": "Rick_Morty_adapter"
+    },
+    "Snoopy": {
+        "path": "lora_adapters/Snoopy/Snoopy_adapter",
+        "adapter_name": "Snoopy_adapter"
+    },
+    "Van_Gogh": {
+        "path": "lora_adapters/Van_Gogh/Van_Gogh_adapter",
+        "adapter_name": "Van_Gogh_adapter"
+    },
+    "Vector": {
+        "path": "lora_adapters/Vector/Vector_adapter",
+        "adapter_name": "Vector_adapter"
+    }
+}

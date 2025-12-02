@@ -1,0 +1,14 @@
+{
+    "level_0": {
+        "path": "lora_adapters/pixel_level_0/pixel_level_0_adapter",
+        "adapter_name": "pixel_level_0_adapter"
+    },
+    "level_1": {
+        "path": "lora_adapters/pixel_level_1/pixel_level_1_adapter",
+        "adapter_name": "pixel_level_1_adapter"
+    },
+    "level_2": {
+        "path": "lora_adapters/pixel_level_2/pixel_level_2_adapter",
+        "adapter_name": "pixel_level_2_adapter"
+    }
+}
