@@ -1,0 +1,23 @@
+TIME_STAMP: ${now:%Y%m%d-%H%M%S}
+
+agent:
+  _target_:            agent.StyQA
+  output_dir:          agent_output/${TIME_STAMP}
+  image_save_dir:      agent_output/${TIME_STAMP}
+  log_dir:             agent_output/${TIME_STAMP}
+  seed:                42
+  width:               1024
+  height:              1024
+  max_new_tokens:      1024
+  max_refine_times:    1
+  num_inference_steps: 25
+  semantic_loras:      lora_adapters/semantic_loras.json
+  pixel_loras:         lora_adapters/pixel_loras.json
+  lora_box:            prompts/lora_box.json
+  sys_prompt_dir:      prompts
+  device:              cuda:0
+
+
+hydra:
+  run:
+    dir: ${agent.output_dir}/hydra-configs

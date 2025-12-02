@@ -1,0 +1,65 @@
+{
+    "3D_Chibi": {
+        "description": "3D Chibi style features exaggeratedly large heads, small bodies, and oversized expressive eyes in a three-dimensional rendering. It combines cute, cartoonish proportions with smooth shading and depth, often used in anime-inspired games and animations for playful, endearing characters."
+    },
+    "American_Cartoon": {
+        "description": "American Cartoon style features bold outlines, exaggerated expressions, vibrant flat colors, and dynamic poses. It emphasizes humor, simplicity, and iconic character design rooted in mid-20th century animation traditions like Looney Tunes and Hanna-Barbera."
+    },
+    "Chinese_Ink": {
+        "description": "Chinese Ink style refers to traditional East Asian brush painting using black ink and water on paper or silk. It emphasizes minimalism, expressive strokes, negative space, and spiritual harmony, often depicting nature, calligraphy, or philosophical themes with subtle tonal gradations."
+    },
+    "Clay_Toy": {
+        "description": "Clay Toy style features soft, rounded forms and matte textures reminiscent of hand-sculpted modeling clay. Figures and objects appear pliable and tactile, with exaggerated proportions and gentle color palettes, evoking handmade charm and childlike whimsy."
+    },
+    "Fabric": {
+        "description": "Fabric style refers to a soft, textured visual aesthetic mimicking woven or draped textiles. It emphasizes natural folds, gentle shadows, and tactile surfaces, often used in fashion, interiors, or digital art to evoke warmth, comfort, and organic movement."
+    },
+    "Ghibli": {
+        "description": "Ghibli style features hand-drawn, painterly animation with soft watercolor textures, lush natural environments, expressive characters, and a whimsical yet emotionally rich atmosphere blending fantasy and everyday life."
+    },
+    "Irasutoya": {
+        "description": "Irasutoya style features simple, flat 2D illustrations with clean lines and minimal shading. Characters and objects are depicted in a cute, approachable manner with soft colors and expressive faces, often used for educational or everyday life contexts."
+    },
+    "Jojo": {
+        "description": "Jojo style refers to the bold, dynamic visual aesthetic from the JoJo’s Bizarre Adventure manga and anime. It features exaggerated poses, sharp lines, vibrant colors, ornate patterns, and dramatic lighting, blending art deco, pop art, and retro influences into a uniquely flamboyant and theatrical design language."
+    },
+    "LEGO": {
+        "description": "LEGO style refers to the distinct visual and design aesthetic inspired by the iconic LEGO building blocks and minifigures. It’s a playful, modular, and highly recognizable 3D style where everything—from people to landscapes—is built from interlocking plastic bricks."
+    },
+    "Line": {
+        "description": "Line style refers to minimalist, clean, and precise vector illustrations defined by thin, uniform strokes. It emphasizes outlines over fills, using negative space and simplicity to convey form, often seen in icons, infographics, and modern UI design."
+    },
+    "Macaron": {
+        "description": "Macaron style refers to a soft, pastel-colored aesthetic with rounded, smooth shapes and delicate textures. It evokes sweetness and whimsy, often featuring gentle gradients, minimal shadows, and a dreamy, candy-like visual tone inspired by French macarons."
+    },
+    "Oil_Painting": {
+        "description": "Oil Painting style features rich, textured brushstrokes, vibrant yet blended colors, and a luminous depth achieved through layering. It evokes classical or impressionist artistry with visible impasto, soft gradients, and emotional expressiveness rooted in traditional canvas techniques."
+    },
+    "Origami": {
+        "description": "Origami style refers to the artistic aesthetic of folded paper, characterized by clean geometric lines, sharp creases, and minimalist forms. It emphasizes precision, symmetry, and negative space, often evoking elegance through simplicity and tactile texture."
+    },
+    "Paper_Cutting": {
+        "description": "Paper Cutting style features intricate, flat silhouettes crafted from single sheets of paper, often with bold outlines and negative space. It emphasizes delicate cutwork, symmetry, and folk-art charm, evoking traditional handcrafted aesthetics through layered or standalone designs."
+    },
+    "Picasso": {
+        "description": "Picasso style refers to the revolutionary cubist aesthetic characterized by fragmented forms, geometric shapes, and multiple perspectives within a single plane. It emphasizes abstraction over realism, often distorting figures with bold lines and contrasting planes to convey emotion and structure."
+    },
+    "Pixel": {
+        "description": "Pixel style refers to a retro digital aesthetic defined by low-resolution, grid-based imagery where each element is composed of visible square pixels. It evokes 8-bit and 16-bit video game graphics, emphasizing blocky forms, limited color palettes, and nostalgic charm."
+    },
+    "Poly": {
+        "description": "Poly style refers to a 3D rendering aesthetic characterized by low-poly geometry, flat shading, and minimal textures. It emphasizes clean, angular shapes and vibrant colors, often evoking retro video game visuals or modern minimalist design."
+    },
+    "Rick_Morty": {
+        "description": "Rick and Morty style features bold, angular linework with exaggerated expressions, vibrant saturated colors, and a chaotic, sci-fi aesthetic. Characters have lanky proportions, large eyes, and dynamic poses against surreal, often grotesque backgrounds. The tone blends dark humor with existential themes through crude yet expressive animation."
+    },
+    "Snoopy": {
+        "description": "Snoopy style features a minimalist, cartoonish dog with a black-and-white beagle design, expressive eyes, and exaggerated emotions. Often shown in imaginative scenarios, it blends whimsy, charm, and gentle humor with clean lines and soft shading."
+    },
+    "Van_Gogh": {
+        "description": "Van Gogh style features bold, swirling brushstrokes, vibrant contrasting colors, and emotional intensity. It emphasizes texture and movement, often depicting landscapes, portraits, or still lifes with expressive, impasto techniques and a vivid, almost hallucinatory realism."
+    },
+    "Vector": {
+        "description": "Vector style refers to clean, scalable graphics defined by mathematical paths and points. It features crisp lines, solid colors, and smooth curves, ideal for logos, icons, and illustrations without pixelation at any size."
+    }
+}
