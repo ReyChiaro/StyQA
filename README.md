@@ -4,6 +4,9 @@ license: mit
 
 # 🎨 StyQA: A Quasi-Agent Framework for Vesatile Style Transfer
 
+<!-- [![arXiv](https://img.shields.io/badge/arXiv-2401.00000-b31b1b.svg)](https://arxiv.org/abs/2401.00000) -->
+[![HuggingFace](https://img.shields.io/badge/🤗-HuggingFace-yellow.svg)](https://huggingface.co/ReyChiaro/StyQA)
+
 ![teaser](figs/teaser.jpg)
 
 ## 🔬 Introduction
@@ -89,3 +92,10 @@ Based on different pipeline commands, StyQA will parse them into workflow and co
 
 ![continuous](figs/continuous.jpg)
 
+## 📝 TODO
+
+- [x] Open-source inference code
+- [x] Deliver demos
+- [ ] Uploads prepared LoRA weights
+- [ ] Open-source training/fine-tuning code
+- [ ] More experiments
